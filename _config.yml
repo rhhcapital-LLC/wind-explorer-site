@@ -2,11 +2,10 @@ title: Wind Explorer
 description: Support for Wind Explorer, an iPhone and iPad app that maps wind, waves and water temperature from NOAA buoys and coastal forecasts.
 theme: minima
 lang: en_US
+url: "https://rhhcapital-llc.github.io"
+baseurl: "/wind-explorer-site"
 header_pages:
   - support.md
   - privacy.md
 plugins:
-  - jekyll-seo-ta
-  
-url: "https://rhhcapital-llc.github.io"
-baseurl: "/wind-explorer-site"
+  - jekyll-seo-tag
