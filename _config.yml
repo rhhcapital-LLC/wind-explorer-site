@@ -1,0 +1,14 @@
+title: Wind Explorer
+description: Support for Wind Explorer, an iPhone and iPad app that maps wind, waves and water temperature from NOAA buoys and coastal forecasts.
+theme: minima
+lang: en_US
+header_pages:
+  - support.md
+  - privacy.md
+plugins:
+  - jekyll-seo-ta
+url: "https://roberthheath.github.io"
+baseurl: "/<repo>"
+  
+url: "https://roberthheath.github.io"
+baseurl: "/wind-explorer-site"
