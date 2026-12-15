@@ -7,8 +7,6 @@ header_pages:
   - privacy.md
 plugins:
   - jekyll-seo-ta
-url: "https://roberthheath.github.io"
-baseurl: "/<repo>"
   
-url: "https://roberthheath.github.io"
+url: "https://rhhcapital.github.io"
 baseurl: "/wind-explorer-site"
