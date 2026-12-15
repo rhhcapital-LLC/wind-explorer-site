@@ -8,5 +8,5 @@ header_pages:
 plugins:
   - jekyll-seo-ta
   
-url: "https://rhhcapital.github.io"
+url: "https://rhhcapital-llc.github.io"
 baseurl: "/wind-explorer-site"
